@@ -14,6 +14,7 @@ Dan berikut beberapa visualisasi Informasi yang dapat disajikan.
 ![pieChart](https://user-images.githubusercontent.com/43957406/79635110-8b006c80-81a1-11ea-86ef-b4efa8df34b5.PNG)
 
 Disini algoritma konversi yang terjadi adalah jika terdapat region yang sama dalam _region_ maka jumlah _units_ bertambah.
+
 contoh kasus digambar kita dapat mengetahui jumlah penjualan pada suatu wilayah. Karena data ini menggunakan **Pie chart** maka kita memanggil fungsi **PieChart** yang telah disediakan oleh google chart.
 
 
