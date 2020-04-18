@@ -22,16 +22,20 @@ contoh kasus digambar kita dapat mengetahui jumlah penjualan pada suatu wilayah.
 
 
 Disini algoritma konversi yang terjadi adalah jika terdapat sales yang sama dalam _rep_ maka jumlah _units_ bertambah.
+
 contoh kasus digambar kita dapat mengetahui jumlah penjualan sales terbanyak. Karena data ini menggunakan **bar chart** maka kita memanggil fungsi **BarChart** yang telah disediakan oleh google chart.
 
 ![barchart2](https://user-images.githubusercontent.com/43957406/79637094-e8e78100-81ae-11ea-887b-6fda60235afc.PNG)
 
 Disini algoritma konversi yang terjadi juga sama jika terdapat produk yang sama dalam _item_ maka jumlah _units_ bertambah.
+
 contoh kasus digambar kita dapat mengetahui jumlah penjualan produk terbanyak.
 
 ![barchart3](https://user-images.githubusercontent.com/43957406/79637115-2fd57680-81af-11ea-961e-0060597a20c6.PNG)
 
 Untuk kasus bar chart yang ketiga ini memiliki algoritma fungsi yang sedikit berbeda karena memiliki 2 data yang dibandingkan menjadi 1 variabel. Jadi pada chart ini kita membuat 2 data yang masing-masing dijadikan data tunggal. Lalu kemudian dijadikan array untuk kemudian dibandingkan menjadi data 1 variabel.
+
+
 contoh kasus diatas adalah perbandingan jumlah penjualan bulanan dalam 2 tahun yang berbeda.
 
 
